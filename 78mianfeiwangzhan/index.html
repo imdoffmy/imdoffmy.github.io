@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78免费网战_免费在线策略游戏平台_免费网页对战热门站点</title>
+<meta name="description" content="78免费网战是专注免费网页对战游戏的在线平台，提供策略、竞技与休闲游戏，免下载即点即玩，每日更新资讯与攻略。">
+<meta name="keywords" content="78免费网战,免费在线游戏,网页对战,免费网页游戏,在线策略游戏">
+<meta property="og:title" content="78免费网战_免费在线策略游戏平台">
+<meta property="og:description" content="免下载、免费畅玩的网页对战游戏平台，覆盖策略、竞技与休闲玩法。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.78mianfei.example/">
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-dark:#1c4bc4;
+  --brand-soft:#e8f0ff;
+  --accent:#ff7a3d;
+  --ink:#1a2138;
+  --ink-2:#4a5570;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(26,33,56,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:1.55rem;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;}
+.container{width:min(1140px,92vw);margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip-link:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.logo span{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;}
+.site-nav a{color:var(--ink-2);font-weight:600;padding:.35rem .2rem;border-radius:6px;transition:color .2s,border-color .2s;}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-dark);text-decoration:none;border-bottom:2px solid var(--brand);}
+.site-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:3px;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1c4bc4 0%,#2f6df6 55%,#4b8bff 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-40%;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 68%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;}
+.hero h1{font-size:clamp(1.85rem,4vw,2.7rem);margin-bottom:.5em;}
+.hero p{color:#e3ecff;max-width:34rem;}
+.hero-badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:.25rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;border:none;border-radius:10px;padding:.72rem 1.4rem;font-size:.98rem;font-weight:700;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(255,122,61,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,122,61,.45);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);
+}
+.hero-card ul{list-style:none;margin:0;padding:0;}
+.hero-card li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:.55rem 0;font-size:.95rem;}
+.hero-card li:last-child{border-bottom:none;}
+.hero-card strong{color:var(--brand-dark);}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head h2{position:relative;padding-left:.85rem;}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.25em;width:.32rem;height:1em;background:var(--brand);border-radius:3px;
+}
+.section-head p{color:var(--ink-2);}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-input{
+  margin-left:auto;border:1px solid var(--line);border-radius:10px;padding:.5rem .9rem;font-size:.92rem;
+  font-family:inherit;min-width:12rem;color:var(--ink);
+}
+.search-input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 2px 10px rgba(26,33,56,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d7fb;}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;gap:.4rem;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body .meta{font-size:.82rem;color:#7a86a2;}
+.card-body p{font-size:.93rem;color:var(--ink-2);margin:0;flex:1;}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.76rem;
+  border-radius:6px;padding:.12rem .5rem;font-weight:700;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem;}
+.icon-btn{
+  background:#f2f5fd;border:1px solid var(--line);border-radius:8px;padding:.34rem .7rem;font-size:.83rem;
+  color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:#ffeceb;border-color:#ffb3ab;color:#d93a2b;font-weight:700;}
+.icon-btn.saved{background:#eafaf0;border-color:#a7e2bf;color:#0f8a4a;font-weight:700;}
+.empty-hint{display:none;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;text-align:center;}
+
+/* news list */
+.news-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:flex;gap:1rem;transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c7d7fb;}
+.news-date{
+  flex:0 0 auto;text-align:center;background:var(--brand-soft);color:var(--brand-dark);border-radius:10px;
+  padding:.5rem .7rem;font-weight:800;line-height:1.2;
+}
+.news-date small{display:block;font-weight:600;font-size:.72rem;}
+.news-item h3{font-size:1.02rem;margin:0 0 .3rem;}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);font-weight:700;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-2);}
+
+/* stats strip */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 0;text-align:center;}
+.stats-grid strong{display:block;font-size:1.7rem;color:var(--brand-dark);}
+.stats-grid span{font-size:.88rem;color:var(--ink-2);}
+
+/* footer */
+.site-footer{background:#16204a;color:#c6d1ee;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer a{color:#c6d1ee;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#93a2c9;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#16204a;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s;
+  z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:0;padding:.5rem 5vw;}
+  .site-nav li{border-bottom:1px solid var(--line);}
+  .site-nav li:last-child{border-bottom:none;}
+  .site-nav a{display:block;padding:.8rem 0;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  .news-list{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-input{margin-left:0;width:100%;}
+  section{padding:2.3rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span></span>78免费网战</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#games">热门对战</a></li>
+        <li><a href="#guide">玩法解析</a></li>
+        <li><a href="#news">平台资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">免下载 · 即点即玩 · 每日更新</span>
+        <h1>78免费网战：免费在线的网页对战游戏平台</h1>
+        <p>78免费网战聚焦网页端对战体验，打开浏览器即可进入策略、竞技与休闲对局。无需安装客户端，账号一键同步进度，跨设备随时续战，让每一场免费网页对战都轻快、稳定、可回味。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">浏览全部对战</a>
+          <a class="btn btn-ghost" href="#guide">查看玩法解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台今日概况">
+        <h2 style="font-size:1.05rem;margin-bottom:.6rem;">今日在线概况</h2>
+        <ul>
+          <li><span>同时在线房间</span><strong>1,284</strong></li>
+          <li><span>新上线网页对战</span><strong>6 款</strong></li>
+          <li><span>平均匹配等待</span><strong>8 秒</strong></li>
+          <li><span>今日免费开放玩法</span><strong>42 项</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据">
+    <div class="container stats-grid">
+      <div><strong>320+</strong><span>网页对战游戏</span></div>
+      <div><strong>98%</strong><span>免下载可用率</span></div>
+      <div><strong>26</strong><span>细分玩法分类</span></div>
+      <div><strong>12 万</strong><span>注册玩家规模</span></div>
+    </div>
+  </div>
+
+  <section id="games">
+    <div class="container">
+      <div class="section-head">
+        <h2>热门免费网页对战</h2>
+        <p>按玩法类型筛选，直接找到适合自己的在线对局。以下内容均可在浏览器中运行，点击卡片上的标签可快速过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="玩法筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="策略">策略</button>
+        <button class="chip" data-filter="竞技">竞技</button>
+        <button class="chip" data-filter="休闲">休闲</button>
+        <button class="chip" data-filter="合作">合作</button>
+        <label class="visually-hidden" for="searchInput">搜索对战游戏</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索玩法或关键词…">
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="策略">
+          <img src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?auto=format&fit=crop&w=640&q=70" alt="78免费网战策略对战棋盘界面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">策略</span>
+            <h3>沙盘推演</h3>
+            <p class="meta">平均单局 12 分钟</p>
+            <p>以资源调度与兵种克制为核心，适合喜欢长线布局的玩家，网页端直接开局。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="146">👍 146</button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="竞技">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=640&q=70" alt="78免费网战竞技对局匹配界面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">竞技</span>
+            <h3>极速对决</h3>
+            <p class="meta">平均单局 4 分钟</p>
+            <p>三分钟一局的快节奏竞技模式，匹配算法优先同水平玩家，胜负反馈清晰。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="203">👍 203</button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="策略">
+          <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=640&q=70" alt="78免费网战资源经营策略玩法截图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">策略</span>
+            <h3>资源经营局</h3>
+            <p class="meta">平均单局 18 分钟</p>
+            <p>围绕采集、建造与防守展开的经营型对战，节奏宽松，适合碎片时间分步推进。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="88">👍 88</button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="休闲">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=640&q=70" alt="78免费网战休闲闯关网页游戏场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">休闲</span>
+            <h3>轻量闯关</h3>
+            <p class="meta">平均单局 6 分钟</p>
+            <p>规则一句话说明的休闲闯关，自动存档，随时关闭页面下次继续。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="121">👍 121</button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="合作">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=640&q=70" alt="78免费网战双人合作对战模式画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">合作</span>
+            <h3>双人协同</h3>
+            <p class="meta">平均单局 9 分钟</p>
+            <p>两人共同防守目标点，语音与文字频道内置，适合与好友组队开黑。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="164">👍 164</button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="竞技">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=640&q=70" alt="78免费网战排位积分竞技排行界面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">竞技</span>
+            <h3>排位阶梯</h3>
+            <p class="meta">平均单局 15 分钟</p>
+            <p>带段位梯度的积分竞技，赛季结算公开透明，战绩可回看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="97">👍 97</button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有匹配的对战玩法，换一个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>平台玩法解析与上手指引</h2>
+        <p>从进入对局到结算，78免费网战把网页对战的体验压缩到最短路径，下面拆解几处关键设计。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">01<small>匹配</small></div>
+          <div>
+            <h3>三步进入对局</h3>
+            <p>选择玩法、确认房间、点击开始，全程不超过五秒。网页对战不依赖下载，设备性能要求低，老机器也能顺畅进入。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">02<small>节奏</small></div>
+          <div>
+            <h3>节奏可调的回合机制</h3>
+            <p>策略类对局提供慢、中、快三档节奏，匹配时会参考玩家习惯，避免节奏错位带来的体验割裂。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">03<small>进度</small></div>
+          <div>
+            <h3>跨端存档与续战</h3>
+            <p>登录同一账号后，桌面端与移动端的对战进度保持一致，临时中断的免费网页对战可随时恢复。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">04<small>公平</small></div>
+          <div>
+            <h3>反机器人复核机制</h3>
+            <p>平台对异常操作进行抽样复核，竞技类对局的结果会在结算页给出简要说明，减少无谓争议。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>78免费网战近期动态</h2>
+        <p>玩法更新、活动节点与优化记录集中呈现，帮助玩家快速判断本周值得投入时间的在线对战内容。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">20<small>十二月</small></div>
+          <div>
+            <h3>策略专区新增三款网页对战</h3>
+            <p>本月中旬上线的三款策略玩法已完成平衡性首轮调整，资源产出曲线更为平滑，新人局不再出现开局压制。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">16<small>十二月</small></div>
+          <div>
+            <h3>移动端界面重排与触控优化</h3>
+            <p>移动端对战区的按钮热区扩大，卡牌选择与地图拖动响应更快，弱网下的重连成功率明显提升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11<small>十二月</small></div>
+          <div>
+            <h3>冬季主题活动开放</h3>
+            <p>活动期内多款休闲与竞技玩法的每日挑战次数增加，完成指定对局可获得限定头像框与对局加速增益。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">06<small>十二月</small></div>
+          <div>
+            <h3>匹配服务器区域扩展</h3>
+            <p>新增两个接入节点后，跨区域对局的延迟分布更加均衡，合作类玩法的组队稳定性得到改善。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于账号、对战与平台使用的集中答疑，点击问题可展开查看完整说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">78免费网战需要下载客户端吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>不需要。平台所有玩法均在浏览器内运行，选择玩法后即可开始网页对战，桌面端与移动端体验一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网页对战对网络和设备有什么要求？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议使用近三年的主流浏览器，网络下行 2Mbps 以上即可流畅游玩。低端设备会自动切换为简化渲染模式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不登录可以玩吗？进度会保存吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>游客模式可体验多数免费玩法，但进度仅保存在本机。登录账号后对战记录、收藏与段位将同步至云端。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对局中遇到异常退出怎么办？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>重新进入同一玩法时会触发续战提示，系统保留最近一次有效局面。若长时间未返回，该局按超时规则结算。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>选择网页对战的三条理由</h2>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date" style="background:#fff2ea;color:#d9612a;">轻</div>
+          <div>
+            <h3>轻量接入</h3>
+            <p>78免费网战把启动成本压到最低，打开页面即可开战，无需等待更新包，也无需为硬件配置担忧。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date" style="background:#eafaf0;color:#0f8a4a;">稳</div>
+          <div>
+            <h3>稳定对局</h3>
+            <p>匹配、断线重连与结算三个环节均有独立保障，网页对战过程中的掉线可恢复，结果可追溯。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date" style="background:#f0ecff;color:#5a3fd0;">新</div>
+          <div>
+            <h3>持续更新</h3>
+            <p>每周补充新玩法与平衡性调整，策略与竞技两条线并行推进，保持免费在线游戏的新鲜度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>78免费网战</h3>
+        <p style="font-size:.9rem;">专注免费网页对战体验的在线平台，覆盖策略、竞技、休闲与合作四类玩法，所有内容均可通过浏览器直接进入。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#games">热门对战</a></li>
+          <li><a href="#guide">玩法解析</a></li>
+          <li><a href="#news">平台资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#games">免费网页游戏推荐</a></li>
+          <li><a href="#guide">在线策略游戏入门</a></li>
+          <li><a href="#news">网页对战平台评测</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 78免费网战 · 免费在线策略与竞技对战平台</span>
+      <span><a href="#top">回到页首</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"78免费网战",
+  "alternateName":"78免费网战_免费在线策略游戏平台",
+  "url":"https://www.78mianfei.example/",
+  "description":"78免费网战是专注免费网页对战游戏的在线平台，提供策略、竞技与休闲游戏，免下载即点即玩。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.78mianfei.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchText = (q === '') || text.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '👍 ' + base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '👍 ' + (base + 1);
+        showToast('已为这款玩法点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已加入收藏列表');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', (!isOpen) ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

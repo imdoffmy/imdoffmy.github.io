@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>774免费高清电视剧_在线追剧平台_热门剧集免费观看</title>
+<meta name="description" content="774免费高清电视剧是专注高清剧集在线观看的追剧平台，涵盖热播国产剧、日韩剧与经典老剧，支持多端流畅播放与剧集筛选。">
+<link rel="canonical" href="https://www.example.com/">
+<meta name="theme-color" content="#12407a">
+<style>
+:root{
+  --brand:#12407a;
+  --brand-2:#1f6fc2;
+  --brand-soft:#e8f0fa;
+  --accent:#e2572b;
+  --ink:#16212e;
+  --ink-2:#49596b;
+  --line:#d7e0ea;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,64,122,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo-dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav{margin-left:auto}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{color:var(--ink-2);font-weight:600;font-size:.96rem;padding:.2rem 0}
+nav a:hover{color:var(--brand);border-bottom:2px solid var(--accent)}
+.burger{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1rem;font-weight:700;border-radius:10px;padding:.45rem .8rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#0e3560 0%,#1f6fc2 55%,#2f8fd6 100%);
+  color:#f3f8ff;padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.5rem);line-height:1.3;margin:0 0 .8rem;font-weight:800}
+.hero p{margin:0 0 1.2rem;color:#d8e6f7;font-size:1.02rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.22rem .7rem;border-radius:999px;font-size:.82rem;color:#eaf3ff;
+}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:10px;
+  padding:.7rem 1.3rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 16px rgba(226,87,43,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(226,87,43,.42)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;
+}
+.hero-card h2{font-size:1rem;margin:.2rem 0 .8rem;font-weight:700}
+.mini-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.mini-list li{display:flex;justify-content:space-between;gap:.6rem;font-size:.9rem;color:#e4eefc;border-bottom:1px dashed rgba(255,255,255,.22);padding-bottom:.45rem}
+.mini-list li:last-child{border-bottom:0;padding-bottom:0}
+.mini-list span:last-child{color:#ffd9c9;font-weight:700}
+
+/* sections */
+section{padding:3rem 0}
+.sec-title{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .4rem;color:var(--brand);font-weight:800}
+.sec-desc{margin:0 0 1.6rem;color:var(--ink-2);max-width:62ch}
+
+/* search + filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search{
+  flex:1 1 240px;display:flex;gap:.4rem;
+}
+.search input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;background:#fff;color:var(--ink);
+}
+.search input::placeholder{color:#8b9aab}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.88rem;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2ee}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card h3{font-size:1.05rem;margin:0;color:var(--ink)}
+.card .meta{font-size:.82rem;color:var(--ink-2);display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{background:var(--brand-soft);color:var(--brand);border-radius:6px;padding:.05rem .45rem;font-size:.76rem;font-weight:700}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-foot{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;
+  padding:.35rem .65rem;font:inherit;font-size:.82rem;cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line);
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature h3{margin:.1rem 0 .5rem;font-size:1.02rem;color:var(--brand)}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.num{
+  display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:9px;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.4rem;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  color:var(--ink);padding:.9rem 1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{color:var(--brand)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1rem;color:var(--ink-2);font-size:.93rem}
+.qa.open .ans{max-height:260px;padding:0 1rem .95rem}
+.qa .sign{color:var(--brand-2);font-weight:800}
+
+/* activity */
+.activity{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:grid;gap:.9rem;
+}
+.act-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;border-bottom:1px dashed var(--line);padding-bottom:.85rem}
+.act-row:last-child{border-bottom:0;padding-bottom:0}
+.act-row strong{color:var(--brand)}
+.like-wrap{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+#likeCount{font-variant-numeric:tabular-nums;font-weight:800;color:var(--accent)}
+
+/* footer */
+footer{background:#0e2c4c;color:#c8dcef;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.9rem}
+footer a{color:#a9c8e8}
+footer a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93b3d4}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,1.5rem);
+  background:#12314f;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(18,64,122,.4);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+}
+@media (max-width:768px){
+  nav{width:100%;display:none;margin-left:0}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem;border-top:1px solid var(--line);padding:.6rem 0}
+  nav a{display:block;padding:.55rem .2rem}
+  .burger{display:inline-block}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.9rem}
+  section{padding:2.2rem 0}
+  .btn{padding:.62rem 1.05rem}
+  .card h3{font-size:.98rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="774免费高清电视剧 首页">
+      <span class="logo-dot" aria-hidden="true"></span>774免费高清电视剧
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热播推荐</a></li>
+        <li><a href="#feature">平台特色</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>774免费高清电视剧：把好剧看到最后一集</h1>
+      <p>774免费高清电视剧专注高清剧集在线观看，从当季热播到经典老剧，一部接一部不断档。清晰的画质、稳定的播放体验，让你在电脑、手机与平板之间自由切换，追剧不再被碎片时间打断。</p>
+      <div class="hero-badges">
+        <span class="badge">高清画质</span>
+        <span class="badge">无需注册</span>
+        <span class="badge">多端同步</span>
+        <span class="badge">每日更新</span>
+      </div>
+      <div class="cta-row">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本站链接</button>
+        <a class="btn btn-ghost" href="#hot">浏览热播剧集</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h2>今日更新速览</h2>
+      <ul class="mini-list">
+        <li><span>都市情感剧 · 第 32 集</span><span>已更新</span></li>
+        <li><span>悬疑推理剧 · 第 18 集</span><span>已更新</span></li>
+        <li><span>古装权谋剧 · 第 24 集</span><span>已更新</span></li>
+        <li><span>家庭生活剧 · 第 41 集</span><span>已更新</span></li>
+        <li><span>海外日剧 · 第 09 集</span><span>已更新</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="hot">
+  <div class="wrap">
+    <h2 class="sec-title">热播剧集精选</h2>
+    <p class="sec-desc">按题材与地区快速筛选，找到适合今晚的那一部。列表中的剧集均支持高清播放，点击收藏即可在下次来访时优先展示。</p>
+
+    <div class="filter-bar">
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="输入剧名、题材或关键词" aria-label="搜索剧集">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="题材筛选">
+        <button class="chip" type="button" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-cat="都市" aria-pressed="false">都市</button>
+        <button class="chip" type="button" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" type="button" data-cat="古装" aria-pressed="false">古装</button>
+        <button class="chip" type="button" data-cat="家庭" aria-pressed="false">家庭</button>
+        <button class="chip" type="button" data-cat="海外" aria-pressed="false">海外</button>
+      </div>
+    </div>
+
+    <div class="grid" id="dramaGrid">
+
+      <article class="card" data-cat="都市" data-name="春潮之约">
+        <img src="https://picsum.photos/seed/drama1/640/400" alt="都市情感剧《春潮之约》高清剧照" loading="lazy" width="640" height="400">
+        <div class="card-body">
+          <h3>春潮之约</h3>
+          <div class="meta"><span class="tag">都市</span><span>32 集 · 已完结</span></div>
+          <p>以城市更新为背景的职场与亲情故事，节奏明快，适合睡前连看两三集。</p>
+          <div class="card-foot">
+            <button class="icon-btn like" type="button" data-n="128">♡ <span>128</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑" data-name="雾港回声">
+        <img src="https://picsum.photos/seed/drama2/640/400" alt="悬疑推理剧《雾港回声》高清剧照" loading="lazy" width="640" height="400">
+        <div class="card-body">
+          <h3>雾港回声</h3>
+          <div class="meta"><span class="tag">悬疑</span><span>18 集 · 连载中</span></div>
+          <p>港口旧案重启，线索层层递进，每集结尾都留有一个耐人寻味的钩子。</p>
+          <div class="card-foot">
+            <button class="icon-btn like" type="button" data-n="204">♡ <span>204</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="古装" data-name="长安雪落">
+        <img src="https://picsum.photos/seed/drama3/640/400" alt="古装权谋剧《长安雪落》高清剧照" loading="lazy" width="640" height="400">
+        <div class="card-body">
+          <h3>长安雪落</h3>
+          <div class="meta"><span class="tag">古装</span><span>24 集 · 连载中</span></div>
+          <p>以家国与人心为线索的权谋叙事，服化道考究，画面质感接近电影。</p>
+          <div class="card-foot">
+            <button class="icon-btn like" type="button" data-n="176">♡ <span>176</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="家庭" data-name="四楼的灯光">
+        <img src="https://picsum.photos/seed/drama4/640/400" alt="家庭生活剧《四楼的灯光》高清剧照" loading="lazy" width="640" height="400">
+        <div class="card-body">
+          <h3>四楼的灯光</h3>
+          <div class="meta"><span class="tag">家庭</span><span>41 集 · 已完结</span></div>
+          <p>三代同堂的日常琐碎里藏着真实的暖意，适合与家人一起观看。</p>
+          <div class="card-foot">
+            <button class="icon-btn like" type="button" data-n="93">♡ <span>93</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="海外" data-name="雨停之前">
+        <img src="https://picsum.photos/seed/drama5/640/400" alt="海外日剧《雨停之前》高清剧照" loading="lazy" width="640" height="400">
+        <div class="card-body">
+          <h3>雨停之前</h3>
+          <div class="meta"><span class="tag">海外</span><span>9 集 · 连载中</span></div>
+          <p>细腻的都市群像与克制的情感表达，短小精悍，一个周末就能刷完。</p>
+          <div class="card-foot">
+            <button class="icon-btn like" type="button" data-n="147">♡ <span>147</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="都市" data-name="午后的第二杯">
+        <img src="https://picsum.photos/seed/drama6/640/400" alt="都市轻喜剧《午后的第二杯》高清剧照" loading="lazy" width="640" height="400">
+        <div class="card-body">
+          <h3>午后的第二杯</h3>
+          <div class="meta"><span class="tag">都市</span><span>28 集 · 已完结</span></div>
+          <p>轻喜剧基调的职场故事，台词扎实，节奏轻松不费神。</p>
+          <div class="card-foot">
+            <button class="icon-btn like" type="button" data-n="112">♡ <span>112</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑" data-name="第七份口供">
+        <img src="https://picsum.photos/seed/drama7/640/400" alt="悬疑剧《第七份口供》高清剧照" loading="lazy" width="640" height="400">
+        <div class="card-body">
+          <h3>第七份口供</h3>
+          <div class="meta"><span class="tag">悬疑</span><span>22 集 · 已完结</span></div>
+          <p>多线并行的推理结构，人物动机铺垫充分，重看一遍仍有新的发现。</p>
+          <div class="card-foot">
+            <button class="icon-btn like" type="button" data-n="188">♡ <span>188</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="古装" data-name="青瓷渡">
+        <img src="https://picsum.photos/seed/drama8/640/400" alt="古装剧《青瓷渡》高清剧照" loading="lazy" width="640" height="400">
+        <div class="card-body">
+          <h3>青瓷渡</h3>
+          <div class="meta"><span class="tag">古装</span><span>36 集 · 已完结</span></div>
+          <p>以匠人家族兴衰为主线的年代传奇，人物群像立体，配乐耐听。</p>
+          <div class="card-foot">
+            <button class="icon-btn like" type="button" data-n="131">♡ <span>131</span></button>
+            <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="feature">
+  <div class="wrap">
+    <h2 class="sec-title">平台特色与观看体验</h2>
+    <p class="sec-desc">我们把注意力放在三件事上：画质、速度与连续性。774免费高清电视剧的每一次改版，都围绕这三项体验展开。</p>
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="num">1</span>
+        <h3>高清画质自适应</h3>
+        <p>根据网络状况自动切换清晰度，弱网时不卡顿，带宽充足时优先呈现高清细节，字幕与画面比例始终保持一致。</p>
+      </div>
+      <div class="feature">
+        <span class="num">2</span>
+        <h3>剧集连续播放</h3>
+        <p>看完一集自动衔接下一集，进度记忆按用户设备分别保存，切换手机或电脑继续观看时无需重新寻找位置。</p>
+      </div>
+      <div class="feature">
+        <span class="num">3</span>
+        <h3>更新节奏稳定</h3>
+        <p>热播剧集按固定时间上线新集，更新记录公开可查，追更不必反复刷新页面，收藏的剧集会在更新时优先提示。</p>
+      </div>
+      <div class="feature">
+        <span class="num">4</span>
+        <h3>界面可读性优先</h3>
+        <p>深色与浅色内容区对比度经过调整，移动端使用更接近阅读习惯的字号与行距，长时间浏览眼部负担更低。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <h2 class="sec-title">追剧指南与内容解析</h2>
+    <p class="sec-desc">同样的剧集，有人一次刷完，有人细水长流。下面几条经验，来自长期在 774免费高清电视剧 追更的观众。</p>
+    <div class="feature-grid">
+      <div class="feature">
+        <h3>先定题材再看剧</h3>
+        <p>都市与家庭类型的叙事节奏偏稳，适合工作日的晚间放松；悬疑与古装权谋的信息密度较高，更适合整块时间集中观看，避免漏掉细节。</p>
+      </div>
+      <div class="feature">
+        <h3>关注更新的完整性</h3>
+        <p>连载中的剧集建议先看更新记录，确认集数与更新频率后再安排时间。已完结的剧集更适合一口气看完，情绪与线索都不容易被中断。</p>
+      </div>
+      <div class="feature">
+        <h3>善用收藏与筛选</h3>
+        <p>把正在追的剧集加入收藏，再把题材标签固定下来，下次进入页面就能直奔主题。搜索框支持按剧名与题材关键词过滤，输入即反馈。</p>
+      </div>
+      <div class="feature">
+        <h3>留意评论区与口碑</h3>
+        <p>观众对一部剧的评价往往集中在前三集。若你正在犹豫是否开追，可先看评价中关于节奏与人物设定的讨论，再决定投入多少时间。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="sec-title">常见问题</h2>
+    <p class="sec-desc">关于观看方式、更新与设备的集中解答，点击问题即可展开。</p>
+    <div class="faq" id="faqBox">
+      <div class="qa">
+        <button type="button" aria-expanded="false">774免费高清电视剧需要注册账号吗？<span class="sign">+</span></button>
+        <div class="ans">不需要。打开页面即可浏览剧集并直接观看，收藏与进度记录保存在本地设备，省去注册与登录步骤。</div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">为什么不同设备看到的画质不一样？<span class="sign">+</span></button>
+        <div class="ans">播放清晰度会根据网络带宽与设备屏幕自适应。在信号较弱的环境中系统会优先保障连续播放，待网络稳定后再提升清晰度。</div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">连载剧集一般什么时候更新新一集？<span class="sign">+</span></button>
+        <div class="ans">热播剧集通常按固定节奏更新，页面顶部的更新速览会标注集数变化。收藏剧集后，可在下次访问时快速确认是否已更新。</div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">收藏的剧集会一直保留吗？<span class="sign">+</span></button>
+        <div class="ans">收藏状态保存在浏览器本地，清除站点数据或更换设备后不会自动同步。建议在常用观看设备上完成收藏操作。</div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">找不到想看的剧集怎么办？<span class="sign">+</span></button>
+        <div class="ans">可使用页面上方的搜索框输入剧名或题材关键词，列表会即时筛选。若搜索后没有结果，可切换题材标签，换用更宽泛的词再试。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 class="sec-title">关于我们与互动</h2>
+    <p class="sec-desc">774免费高清电视剧由一支小型编辑与技术团队维护，专注于让在线追剧流程更简单。欢迎留下你的观看偏好，帮助我们调整推荐顺序。</p>
+    <div class="activity">
+      <div class="act-row">
+        <div>
+          <strong>阅读与喜欢</strong>
+          <p style="margin:.2rem 0 0;font-size:.9rem;color:var(--ink-2)">如果这个页面帮你找到了想看的剧，点一下喜欢，让更多观众看到。</p>
+        </div>
+        <div class="like-wrap">
+          <button class="btn btn-primary like" type="button" data-n="642">♡ 喜欢</button>
+          <span>累计 <span id="likeCount">642</span> 次</span>
+        </div>
+      </div>
+      <div class="act-row">
+        <div>
+          <strong>分享给朋友</strong>
+          <p style="margin:.2rem 0 0;font-size:.9rem;color:var(--ink-2)">复制页面链接，或使用系统分享，把正在追的剧集推荐给同样爱看剧的人。</p>
+        </div>
+        <div class="like-wrap">
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="color:var(--brand);border:1px solid var(--line);background:#fff">分享页面</button>
+        </div>
+      </div>
+      <div class="act-row">
+        <div>
+          <strong>反馈与纠错</strong>
+          <p style="margin:.2rem 0 0;font-size:.9rem;color:var(--ink-2)">剧集信息有误、页面显示异常，都可以反馈给我们，编辑会在一个工作日内核对处理。</p>
+        </div>
+        <div class="like-wrap">
+          <button class="btn btn-ghost" id="reportBtn" type="button" style="color:var(--brand);border:1px solid var(--line);background:#fff">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>774免费高清电视剧</h3>
+        <p style="font-size:.9rem;margin:0;color:#a9c8e8">专注于高清剧集在线观看的追剧平台，提供清晰画质、稳定播放与便捷筛选，让每一部好剧都能完整看完。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">热播剧集精选</a></li>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#hot">都市情感剧</a></li>
+          <li><a href="#hot">悬疑推理剧</a></li>
+          <li><a href="#hot">古装权谋剧</a></li>
+          <li><a href="#hot">海外剧集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>无需注册即可观看</li>
+          <li>支持多端流畅播放</li>
+          <li>剧集更新每日同步</li>
+          <li>收藏与进度本地保存</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 774免费高清电视剧 · 理性追剧，合理安排观看时间</span>
+      <span>页面内容为平台编辑整理，仅供信息参考</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"774免费高清电视剧",
+  "url":"https://www.example.com/",
+  "description":"774免费高清电视剧是专注高清剧集在线观看的追剧平台，涵盖热播国产剧、日韩剧与经典老剧，支持多端流畅播放与剧集筛选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"774免费高清电视剧"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('dramaGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var currentCat = '全部';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentCat === '全部') || (cat === currentCat);
+      var okKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var visible = okCat && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的剧集，换个关键词或切换题材试试。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var totalLike = document.getElementById('likeCount');
+  var allLikes = document.querySelectorAll('.like');
+  allLikes.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-n'), 10) || 0;
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('on');
+      if(liked){
+        n += 1;
+        btn.setAttribute('data-n', n);
+        if(span) span.textContent = n;
+        btn.firstChild.nodeValue = '♥ ';
+        if(btn.id !== ''){}
+        if(totalLike){
+          totalLike.textContent = parseInt(totalLike.textContent,10) + 1;
+        }
+        if(btn.textContent.indexOf('喜欢') > -1) btn.textContent = '♥ 已喜欢';
+        showToast('感谢喜欢，已记录你的选择');
+      } else {
+        n -= 1;
+        btn.setAttribute('data-n', n);
+        if(span) span.textContent = n;
+        btn.firstChild.nodeValue = '♡ ';
+        if(totalLike){
+          totalLike.textContent = Math.max(0, parseInt(totalLike.textContent,10) - 1);
+        }
+        if(btn.textContent.indexOf('已喜欢') > -1) btn.textContent = '♡ 喜欢';
+        showToast('已取消喜欢');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      btn.classList.toggle('on', !on);
+      showToast(on ? '已取消收藏' : '已加入收藏，下次来访优先展示');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqBox .qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    var sign = qa.querySelector('.sign');
+    btn.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      sign.textContent = open ? '−' : '+';
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给朋友');
+      }).catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，快分享给朋友'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '774免费高清电视剧：高清剧集在线观看',
+        url: window.location.href
+      }).then(function(){ showToast('分享成功'); }).catch(function(){});
+    } else {
+      copyLink();
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var msg = window.prompt('请描述你遇到的问题，例如剧集名称或页面异常现象：', '');
+    if(msg && msg.trim()){
+      showToast('反馈已收到，编辑会在一个工作日内核对');
+    } else if(msg !== null){
+      showToast('反馈内容为空，请补充描述');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

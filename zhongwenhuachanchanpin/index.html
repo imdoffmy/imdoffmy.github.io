@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文化产产品_传统文创品牌_文化衍生产品</title>
+<meta name="description" content="中文化产产品专注传统工艺与现代设计的融合，提供文创礼盒、非遗手作、定制周边与文化主题产品，欢迎了解品牌故事与合作方式。">
+<meta name="keywords" content="中文化产产品,文创产品,非遗手作,文化衍生产品">
+<meta property="og:title" content="中文化产产品_传统文创品牌_文化衍生产品">
+<meta property="og:description" content="中文化产产品专注传统工艺与现代设计的融合，提供文创礼盒、非遗手作、定制周边与文化主题产品。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhonghuachanpin.example/">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-dark:#15413e;
+  --brand-light:#e6f0ef;
+  --accent:#c8763c;
+  --accent-soft:#f6e7da;
+  --ink:#1c2526;
+  --ink-soft:#4b5859;
+  --line:#d7e0df;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(21,65,62,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.55rem;}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;}
+.nav-toggle{
+  display:none;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.2rem;
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{padding:clamp(2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;padding:.3rem .85rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a4a1f;font-size:.82rem;font-weight:600;letter-spacing:.04em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);color:var(--brand-dark);letter-spacing:-.01em;}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.45rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,91,.25);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);background:var(--brand-dark);outline:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-light);outline:none;}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.65rem .95rem;font-size:.85rem;color:var(--brand-dark);font-weight:600;
+  box-shadow:0 6px 18px rgba(0,0,0,.12);
+}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1rem 0 0;padding:0;list-style:none;}
+.stats li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+.stats strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:800;}
+.stats span{font-size:.85rem;color:var(--ink-soft);}
+
+/* Generic sections */
+.section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:44em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* Filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.6rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.88rem;transition:all .2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none;}
+.chip.selected{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem 1rem;}
+.search-box input{border:none;outline:none;font-size:.9rem;width:11rem;background:transparent;color:var(--ink);}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;}
+.search-box button:hover{background:var(--brand-dark);}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d6d4;}
+.card figure{margin:0;overflow:hidden;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover img{transform:scale(1.04);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tag{display:inline-block;font-size:.76rem;padding:.18rem .6rem;border-radius:6px;background:var(--brand-light);color:var(--brand-dark);font-weight:600;align-self:flex-start;}
+.card h3{font-size:1.05rem;margin:0;color:var(--brand-dark);}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-actions{display:flex;align-items:center;gap:.6rem;padding-top:.4rem;flex-wrap:wrap;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;color:var(--ink-soft);transition:all .2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none;}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a4a1f;}
+.empty-note{display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split-text h2{font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand-dark);}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem;}
+.feature-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-soft);}
+.feature-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:2;}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr);}
+.timeline li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;padding:1.1rem 1.2rem;}
+.timeline b{display:block;color:var(--brand);font-size:1.05rem;}
+.timeline span{font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;background:none;border:none;font-size:1rem;font-weight:600;color:var(--brand-dark);text-align:left;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,3vw,2rem);}
+.cta p{color:#dceeed;margin:0;}
+.cta-form{display:flex;flex-direction:column;gap:.7rem;}
+.cta-form input{
+  padding:.8rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;outline:none;
+}
+.cta-form input::placeholder{color:#c7dedc;}
+.cta-form input:focus{border-color:#fff;background:rgba(255,255,255,.2);}
+.cta-form button{padding:.8rem;border-radius:10px;border:none;background:var(--accent);color:#fff;font-weight:700;font-size:.95rem;}
+.cta-form button:hover{background:#b06630;}
+.form-msg{font-size:.82rem;color:#ffe6cf;min-height:1.2em;}
+
+/* Footer */
+.site-footer{background:#123c39;color:#cfe2e0;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.footer-grid a{font-size:.88rem;color:#b7d1cf;}
+.footer-grid a:hover{color:#fff;text-decoration:underline;}
+.footer-brand p{font-size:.88rem;color:#a8c6c3;max-width:26em;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#9dbdba;}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,95,91,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px;}
+  .nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem;}
+  .nav a{padding:.7rem .9rem;border-radius:10px;}
+  .hero-grid,.split,.cta{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+}
+@media (max-width:560px){
+  .cards{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1;justify-content:center;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"中文化产产品",
+      "url":"https://www.zhonghuachanpin.example/",
+      "description":"中文化产产品专注传统工艺与现代设计融合，提供文创礼盒、非遗手作、定制周边与文化主题产品。",
+      "sameAs":["https://www.zhonghuachanpin.example/"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"中文化产产品",
+      "url":"https://www.zhonghuachanpin.example/",
+      "description":"中文化产产品品牌官网，展示文创礼盒、非遗手作区、文化衍生产品与品牌故事。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">中</span>中文化产产品
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#craft">工艺特色</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">传统工艺 · 当代设计</span>
+          <h1>中文化产产品，让传统之美走进日常</h1>
+          <p class="hero-lead">我们把书画纹样、器物形制与非遗技艺，转化为可触、可用、可收藏的中文化产产品。从一枚书签、一只茶盏，到整套节庆礼盒，每一件产品都保留了手作的温度与文化的层次，也回应着当代生活的审美与实用需求。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">浏览产品系列</a>
+            <a class="btn btn-ghost" href="#contact">获取合作方案</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=70" alt="中文化产产品手作展台上的陶瓷茶具与木质文创器物">
+          <figcaption class="hero-badge">限量手作 · 每件均有编号</figcaption>
+        </figure>
+      </div>
+      <ul class="stats">
+        <li><strong>18</strong><span>年工艺积累</span></li>
+        <li><strong>126</strong><span>位合作匠人</span></li>
+        <li><strong>340+</strong><span>款文化衍生产品</span></li>
+        <li><strong>52</strong><span>座城市文化机构合作</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section alt" id="products">
+    <div class="container">
+      <div class="section-head">
+        <h2>中文化产产品系列</h2>
+        <p>按使用场景与工艺类型划分，覆盖礼赠、家居、办公与收藏四类需求。可按标签筛选，也可直接搜索产品名称或关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip selected" data-filter="all">全部</button>
+        <button class="chip" data-filter="gift">节庆礼赠</button>
+        <button class="chip" data-filter="home">家居器物</button>
+        <button class="chip" data-filter="office">办公文房</button>
+        <button class="chip" data-filter="hand">非遗手作</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索产品名称…" aria-label="搜索产品">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="gift hand" data-name="青瓷纹样节庆礼盒">
+          <figure><img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=70" alt="青瓷纹样节庆礼盒套装包含茶盏与丝质包装"></figure>
+          <div class="card-body">
+            <span class="tag">节庆礼赠</span>
+            <h3>青瓷纹样节庆礼盒</h3>
+            <p>以宋式青瓷为灵感，礼盒内嵌茶盏、茶托与织锦包布，适合节庆赠礼与文化机构限量发行。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="128" type="button">♡ 128</button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-name="榫卯结构文房笔架">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="榫卯结构木质文房笔架置于书桌之上"></figure>
+          <div class="card-body">
+            <span class="tag">办公文房</span>
+            <h3>榫卯结构文房笔架</h3>
+            <p>采用可拆卸榫卯结构，不施一颗金属钉，便于收纳与携带，是办公桌面上的东方秩序感。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="96" type="button">♡ 96</button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hand" data-name="掐丝缠枝纹杯垫">
+          <figure><img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=70" alt="掐丝工艺缠枝纹杯垫成品细节展示"></figure>
+          <div class="card-body">
+            <span class="tag">非遗手作</span>
+            <h3>掐丝缠枝纹杯垫</h3>
+            <p>手工掐丝与填色工艺，缠枝纹连续回环，底衬软木防滑，适合茶席与咖啡桌的日常摆设。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="74" type="button">♡ 74</button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="云纹陶土香插">
+          <figure><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=70" alt="云纹陶土香插搭配线香摆放在窗台"></figure>
+          <div class="card-body">
+            <span class="tag">家居器物</span>
+            <h3>云纹陶土香插</h3>
+            <p>柴烧粗陶胎体，表面保留拉坯手纹，云纹开孔让烟线自然盘旋，是客厅里安静的日常仪式。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="112" type="button">♡ 112</button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift office" data-name="碑帖拓片笔记本">
+          <figure><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="碑帖拓片封面笔记本与钢笔摆放在木桌上"></figure>
+          <div class="card-body">
+            <span class="tag">办公文房</span>
+            <h3>碑帖拓片笔记本</h3>
+            <p>封面取法碑帖拓片肌理，内页选用米色书写纸，适合记录、抄写与携行，也能作为文化礼品。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="87" type="button">♡ 87</button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home hand" data-name="手工织造桌旗">
+          <figure><img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=800&q=70" alt="手工织造纹样桌旗铺在餐桌上"></figure>
+          <div class="card-body">
+            <span class="tag">家居器物</span>
+            <h3>手工织造纹样桌旗</h3>
+            <p>以传统织机手工织造，纹样取自织锦与云肩图案，天然棉麻混纺，垂坠度适中，四季皆宜。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="65" type="button">♡ 65</button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn share" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到相符的中文化产产品，请更换关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524578271613-d550eacf6090?auto=format&fit=crop&w=900&q=70" alt="工坊内匠人正在整理中文化产产品包装与成品">
+      </figure>
+      <div class="split-text">
+        <h2>品牌故事：把文化做成可以使用的物件</h2>
+        <p>中文化产产品起步于一个小型工坊，最初只是为几座地方博物馆复刻纹样书签。随着合作深入，我们意识到，文化衍生产品不该只是纪念品，而应当在材料、结构与使用体验上真正站得住脚。</p>
+        <p>于是我们建立了匠人协作网络，把织造、掐丝、陶烧、木作等工艺的师傅请进设计流程前端，让设计在图纸阶段就尊重材料的性格。每一批中文化产产品都会标注工艺来源、制作周期与养护方式，向使用者说明它的来处。</p>
+        <ul class="feature-list">
+          <li>纹样来源可追溯，尊重传统图案的原生语境</li>
+          <li>材料以天然棉麻、陶土、竹木为主，减少复合材质</li>
+          <li>包装使用可回收纸材，控制过度设计</li>
+          <li>每件手作产品附工艺卡与养护建议</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section class="section alt" id="craft">
+    <div class="container">
+      <div class="section-head">
+        <h2>工艺特色与产品脉络</h2>
+        <p>文化衍生产品的价值不只在外观，更在于工艺细节与使用耐久度。以下是我们长期打磨的四个方向。</p>
+      </div>
+      <ul class="timeline">
+        <li><b>纹样整理</b><span>建立纹样资料库，按题材、时代、载体分类，形成中文化产产品设计的基础语汇，避免简单拼贴。</span></li>
+        <li><b>材料试验</b><span>对陶土收缩率、织物流水性、木材含水率进行长期测试，确保产品在不同气候下稳定使用。</span></li>
+        <li><b>工艺协同一</b><span>设计与匠人共同打样，单件产品往往经历三到五轮修改，兼顾手作感与一致性。</span></li>
+        <li><b>场景验证</b><span>把产品放进真实茶席、书桌与节庆礼赠场景试用，根据反馈调整尺寸与重量。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于中文化产产品的常见问题</h2>
+        <p>点击问题查看回答，内容涉及定制、工艺与售后等实际使用场景。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">是否支持企业或机构定制中文化产产品？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>支持。我们可基于既有纹样库做图案、尺寸与包装上的调整，也可根据机构藏品的文化背景开发专属系列。定制通常需要四到六周打样与确认周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">手作产品会有差异吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>会。掐丝、织造与陶烧均为手工参与环节，纹样细节、釉色深浅与织物密度存在自然差异，这也是手作产品的特征。我们会在出货前进行逐件质检。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">文化衍生产品如何养护？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>陶土与木质器物避免长时间暴晒与浸泡；织物建议手洗阴干；掐丝类产品避免与硬物磕碰。每件产品随附工艺卡，写明对应的养护要点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">产品是否适合跨境运输？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>礼盒类产品采用加厚纸浆内衬与可回收外箱，适合常规空运。陶土与玻璃类部件会额外增加缓冲层，跨境订单将提前告知包装方案。</p></div>
+        </div>
+      </div>
+      <div class="section-head" style="margin-top:2.2rem">
+        <h3 style="color:var(--brand-dark)">最新动态</h3>
+        <p>2026年冬季，中文化产产品完成第三批织造桌旗的小批量试产，并新增两款榫卯文房配件；同期，与三座城市文化机构联合推出的节庆礼盒已进入筹备阶段，预计在春季面向公众发布。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>合作咨询与合作方案</h2>
+          <p>欢迎文化机构、企业与礼品渠道与我们联系。留下邮箱，我们将发送中文化产产品的工艺说明与定制流程资料，并在两个工作日内回复。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入您的邮箱" aria-label="邮箱">
+          <button type="submit">提交咨询</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>中文化产产品</h4>
+        <p>以传统工艺为底，以当代生活为尺，持续开发可使用的文化衍生产品。</p>
+      </div>
+      <div>
+        <h4>产品分类</h4>
+        <ul>
+          <li><a href="#products">节庆礼赠</a></li>
+          <li><a href="#products">家居器物</a></li>
+          <li><a href="#products">办公文房</a></li>
+          <li><a href="#products">非遗手作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">工艺特色</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#contact">合作方案</a></li>
+          <li><a href="#contact">定制咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文化产产品 保留所有权利</span>
+      <span>传统工艺 · 当代设计 · 文化衍生产品</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var matchCat = (currentFilter === 'all') || cat.indexOf(currentFilter) !== -1;
+      var matchKw = !kw || name.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); });
+      chip.classList.add('selected');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选产品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      count += on ? 1 : -1;
+      btn.setAttribute('data-count', count);
+      btn.textContent = (on ? '♥ ' : '♡ ') + count;
+      if(on) showToast('已为该产品点赞');
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(window.location.href).then(function(){
+          showToast('产品链接已复制，可分享给好友');
+        }).catch(function(){ showToast('分享链接：' + window.location.href); });
+      } else {
+        showToast('分享链接：' + window.location.href);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 合作表单 */
+  var form = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent = '请输入有效的邮箱地址，方便我们回复合作资料。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '提交成功，我们将在两个工作日内回复您的咨询。';
+    showToast('咨询已提交');
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
